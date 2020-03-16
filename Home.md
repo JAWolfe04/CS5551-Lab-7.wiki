@@ -31,6 +31,10 @@
 # Steps
 
 # Youtube Video
+Bill Yerkes's Youtube Video:
+
+Jonathan Wolfe's Youtube Video:
+[![Video Demonstration](https://img.youtube.com/vi/zwrk5YsJOUk/0.jpg)](https://www.youtube.com/watch?v=zwrk5YsJOUk)
 
 # References
 1. [How to Deploy a Node.js Application On AWS EC2 Server](https://ourcodeworld.com/articles/read/977/how-to-deploy-a-node-js-application-on-aws-ec2-server)
